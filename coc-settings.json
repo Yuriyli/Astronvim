@@ -1,0 +1,20 @@
+{
+  "languageserver": {
+    "angular": {
+      "command": "ngserver",
+      "args": [
+        "--stdio",
+        "--tsProbeLocations",
+        "/usr/local/lib/node_modules/typescript/lib/CHANGE/THIS/TO/YOUR/GLOBAL/NODE_MODULES",
+        "--ngProbeLocations",
+        "/usr/local/lib/node_modules/@angular/language-server/bin/CHANGE/THIS/TO/YOUR/GLOBAL/NODE_MODULES"
+      ],
+      "filetypes": [
+        "ts",
+        "typescript",
+        "html"
+      ],
+      "trace.server.verbosity": "verbose"
+    }
+  }
+}
